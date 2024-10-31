@@ -1,0 +1,1 @@
+Once the data has been processed and put through the pipeline, it is merged with jurisdictional cluster data to generate cluster snapshot reports using Tableau. 
